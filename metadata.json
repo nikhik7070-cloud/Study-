@@ -1,0 +1,6 @@
+{
+  "name": "BharatPrep",
+  "description": "Indian competitive exam preparation desk for UPSC, SSC, Banking, JEE, NEET, and State PSC with bilingual mock tests, PYQs, and NCERT library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
